@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CarpVigo – Salony Wędkarskie w Kielcach i Pińczowie. Sprzęt karpiowy, wędki, kołowrotki, przynęty i akcesoria. Zapraszamy!"
+    />
+    <title>CarpVigo – Salony Wędkarskie | Kielce &amp; Pińczów</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header class="header" id="header">
+      <div class="container">
+        <a href="index.html" class="logo" id="logo">
+          <img src="img/logo.png" alt="CarpVigo logo" class="logo__img" />
+          <div>
+            <div class="logo__text">
+              <span class="logo__carp">Carp</span
+              ><span class="logo__vigo">Vigo</span>
+            </div>
+            <div class="logo__tagline">Salony Wędkarskie</div>
+          </div>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Otwórz menu">
+          <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav" id="main-nav">
+          <a
+            href="#contact"
+            class="nav__link nav__link--active"
+            id="nav-contact"
+            >Kontakt</a
+          >
+          <a href="#categories" class="nav__link" id="nav-categories"
+            >Kategorie</a
+          >
+          <a href="#about" class="nav__link" id="nav-about">O nas</a>
+          <a href="#brands" class="nav__link" id="nav-brands">Marki</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img
+          src="img/atmosphere.png"
+          alt="Jezioro o poranku – wędkarstwo karpiowe"
+        />
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container">
+        <div class="hero__content fade-in">
+          <div class="hero__badge">
+            <i data-lucide="map-pin" class="icon-sm"></i>
+            Dwie lokalizacje – Kielce i Pińczów
+          </div>
+          <h1 class="hero__title">
+            Twój sklep<br />
+            <span>wędkarski</span> CarpVigo
+          </h1>
+          <p class="hero__description">
+            Szeroki wybór sprzętu karpiowego i wędkarskiego. Sprawdzone marki,
+            fachowa obsługa i dobre ceny w dwóch salonach na
+            Świętokrzyszczyźnie.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary" id="hero-cta-contact">
+              <i data-lucide="map-pin" class="icon-sm"></i> Znajdź nas
+            </a>
+            <a href="#categories" class="btn btn--outline" id="hero-cta-offer">
+              Nasza oferta
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Gdzie nas znajdziesz</span>
+          <h2 class="section__title">Nasze salony</h2>
+          <p class="section__subtitle">
+            Zapraszamy do odwiedzin w jednej z dwóch naszych lokalizacji
+          </p>
+        </div>
+
+        <div class="stores-grid">
+          <!-- Sklep 1 – Kielce -->
+          <div class="store-card" id="store-kielce">
+            <div class="store-card__header">
+              <div class="store-card__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h3 class="store-card__city">Kielce</h3>
+                <p class="store-card__address">
+                  ul. Olszewskiego 9, pawilon 9<br />25-663 Kielce
+                </p>
+              </div>
+            </div>
+
+            <div class="store-card__info">
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="phone"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">Telefon</div>
+                  <a href="tel:+48606115702" class="store-info-item__value"
+                    >606 115 702</a
+                  >
+                </div>
+              </div>
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="mail"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">E-mail</div>
+                  <a
+                    href="mailto:kielce@carpvigo.pl"
+                    class="store-info-item__value"
+                    >kielce@carpvigo.pl</a
+                  >
+                </div>
+              </div>
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="clock"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">Godziny otwarcia</div>
+                  <div class="store-info-item__value">
+                    Pon – Pt: 9:00 – 19:00
+                  </div>
+                  <div class="store-info-item__value">Sobota: 9:00 – 15:00</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="store-card__map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3375.249415394254!2d20.6185537!3d50.892430999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4718277c2a1d1cff%3A0x7fbd55ba74f9d55d!2sSalon%20W%C4%99dkarski%20carpvigo!5e1!3m2!1spl!2spl!4v1781082605957!5m2!1spl!2spl"
+                width="600"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa – CarpVigo Kielce"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Sklep 2 – Pińczów -->
+          <div class="store-card" id="store-pinczow">
+            <div class="store-card__header">
+              <div class="store-card__icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h3 class="store-card__city">Pińczów</h3>
+                <p class="store-card__address">
+                  ul. Batalionów Chłopskich 56<br />28-400 Pińczów
+                </p>
+              </div>
+            </div>
+
+            <div class="store-card__info">
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="phone"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">Telefon</div>
+                  <a href="tel:+48662304324" class="store-info-item__value"
+                    >662 304 324</a
+                  >
+                </div>
+              </div>
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="mail"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">E-mail</div>
+                  <a
+                    href="mailto:biuro@carpvigo.pl"
+                    class="store-info-item__value"
+                    >biuro@carpvigo.pl</a
+                  >
+                </div>
+              </div>
+              <div class="store-info-item">
+                <span class="store-info-item__icon"
+                  ><i data-lucide="clock"></i
+                ></span>
+                <div>
+                  <div class="store-info-item__label">Godziny otwarcia</div>
+                  <div class="store-info-item__value">
+                    Pon – Pt: 8:00 – 18:00
+                  </div>
+                  <div class="store-info-item__value">Sobota: 8:00 – 14:00</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="store-card__map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.4492834790276!2d20.5337221!3d50.5160884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4717be2d4991f5a9%3A0x43ab4c6837722546!2sSalon%20W%C4%99dkarski%20carpvigo!5e1!3m2!1spl!2spl!4v1781082616592!5m2!1spl!2spl"
+                width="600"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa – CarpVigo Pińczów"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Categories ===== -->
+    <section class="section section--alt" id="categories">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Asortyment</span>
+          <h2 class="section__title">Popularne kategorie</h2>
+          <p class="section__subtitle">
+            Znajdź dokładnie to, czego potrzebujesz na swoje następne wyprawy
+          </p>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card" id="cat-wedki">
+            <span class="category-card__icon"><i data-lucide="fish"></i></span>
+            <div class="category-card__name">Wędki</div>
+          </div>
+          <div class="category-card" id="cat-kolowrotki">
+            <span class="category-card__icon"
+              ><i data-lucide="settings-2"></i
+            ></span>
+            <div class="category-card__name">Kołowrotki</div>
+          </div>
+          <div class="category-card" id="cat-przynety">
+            <span class="category-card__icon"><i data-lucide="zap"></i></span>
+            <div class="category-card__name">Przynęty</div>
+          </div>
+          <div class="category-card" id="cat-zanety">
+            <span class="category-card__icon"
+              ><i data-lucide="beaker"></i
+            ></span>
+            <div class="category-card__name">Zanęty i kulki</div>
+          </div>
+          <div class="category-card" id="cat-akcesoria">
+            <span class="category-card__icon"
+              ><i data-lucide="toolbox"></i
+            ></span>
+            <div class="category-card__name">Akcesoria</div>
+          </div>
+          <div class="category-card" id="cat-namioty">
+            <span class="category-card__icon"><i data-lucide="tent"></i></span>
+            <div class="category-card__name">Namioty i krzesła</div>
+          </div>
+          <div class="category-card" id="cat-elektronika">
+            <span class="category-card__icon"><i data-lucide="radio"></i></span>
+            <div class="category-card__name">Elektronika</div>
+          </div>
+          <div class="category-card" id="cat-odziez">
+            <span class="category-card__icon"><i data-lucide="shirt"></i></span>
+            <div class="category-card__name">Odzież wędkarska</div>
+          </div>
+          <div class="category-card" id="cat-zylki">
+            <span class="category-card__icon"><i data-lucide="link"></i></span>
+            <div class="category-card__name">Żyłki i plecionki</div>
+          </div>
+          <div class="category-card" id="cat-haki">
+            <span class="category-card__icon"
+              ><i data-lucide="anchor"></i
+            ></span>
+            <div class="category-card__name">Haki i Główki Jigowe</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About / Why Us ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about__image">
+            <img
+              src="img/atmosphere.png"
+              alt="Piękne jezioro karpiarskie o wschodzie słońca"
+            />
+          </div>
+          <div class="about__content">
+            <span class="section__label">Dlaczego my?</span>
+            <h2 class="about__title">Pasja do wędkarstwa od lat</h2>
+            <p class="about__text">
+              CarpVigo to salony stworzone przez wędkarzy dla wędkarzy. Stawiamy
+              na sprawdzone marki, uczciwe ceny i profesjonalne doradztwo.
+              Znajdziesz u nas wszystko, czego potrzebujesz – od wędek po
+              zanęty.
+            </p>
+            <ul class="features-list">
+              <li>Szeroki wybór sprzętu karpiowego i spławikowego</li>
+              <li>Sprawdzone marki: Shimano, Daiwa, Fox, Nash, Prologic</li>
+              <li>Fachowa obsługa i doradztwo nad wodą</li>
+              <li>Dwie lokalizacje – Kielce i Pińczów</li>
+              <li>Sklep internetowy: carpvigo.pl</li>
+            </ul>
+            <a href="#contact" class="btn btn--orange" id="about-cta">
+              <i data-lucide="map-pin" class="icon-sm"></i> Odwiedź nas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Brands ===== -->
+    <section class="brands-strip" id="brands">
+      <div class="container">
+        <div class="brands-strip__title">Zaufane marki w naszej ofercie</div>
+        <ul class="brands-list">
+          <li>Shimano</li>
+          <li>Daiwa</li>
+          <li>Fox</li>
+          <li>Nash</li>
+          <li>Prologic</li>
+          <li>Korda</li>
+          <li>Dynamite Baits</li>
+          <li>ESP</li>
+          <li>RidgeMonkey</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="logo">
+              <img
+                src="img/logo.png"
+                alt="CarpVigo logo"
+                class="logo__img logo__img--footer"
+              />
+              <div>
+                <div class="logo__text">
+                  <span class="logo__carp">Carp</span
+                  ><span class="logo__vigo logo__vigo--footer">Vigo</span>
+                </div>
+                <div class="logo__tagline" style="color: #9ca3af">
+                  Salony Wędkarskie
+                </div>
+              </div>
+            </div>
+            <p class="footer__brand-text">
+              CarpVigo – Twój sklep wędkarski w Kielcach i Pińczowie. Sprzęt
+              karpiowy, wędki, kołowrotki, przynęty i akcesoria.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__heading">Kielce</h3>
+            <ul class="footer__links">
+              <li>ul. Olszewskiego 9, paw. 9</li>
+              <li>25-663 Kielce</li>
+              <li><a href="tel:+48606115702">606 115 702</a></li>
+              <li>
+                <a href="mailto:kielce@carpvigo.pl">kielce@carpvigo.pl</a>
+              </li>
+              <li>Pon–Pt: 9:00–19:00</li>
+              <li>Sob: 9:00–15:00</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__heading">Pińczów</h3>
+            <ul class="footer__links">
+              <li>ul. Batalionów Chłopskich 56</li>
+              <li>28-400 Pińczów</li>
+              <li><a href="tel:+48662304324">662 304 324</a></li>
+              <li><a href="mailto:biuro@carpvigo.pl">biuro@carpvigo.pl</a></li>
+              <li>Pon–Pt: 8:00–18:00</li>
+              <li>Sob: 8:00–14:00</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__heading">Sklep online</h3>
+            <ul class="footer__links">
+              <li>
+                <a href="https://www.carpvigo.pl" target="_blank" rel="noopener"
+                  >www.carpvigo.pl</a
+                >
+              </li>
+              <li><a href="#categories">Kategorie produktów</a></li>
+              <li><a href="#about">O nas</a></li>
+              <li><a href="#contact">Kontakt i mapa</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2025 CarpVigo – Wszelkie prawa zastrzeżone</span>
+          <a
+            href="https://www.carpvigo.pl"
+            target="_blank"
+            rel="noopener"
+            class="footer__bottom-link"
+            >carpvigo.pl</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Nav Toggle + Lucide init -->
+    <script>
+      lucide.createIcons();
+      document
+        .getElementById("nav-toggle")
+        .addEventListener("click", function () {
+          document.getElementById("main-nav").classList.toggle("nav--open");
+        });
+    </script>
+  </body>
+</html>
